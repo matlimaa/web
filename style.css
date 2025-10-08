@@ -135,7 +135,7 @@ input {
     background-color: #2c2c2c;
     color: #fff;
     text-align: center;
-    padding: 8px 0;
+    padding: 5px 0;
     font-size: 13px;
     border-top: 1px solid #3a3a3a;
     position: fixed;
@@ -143,4 +143,5 @@ input {
     left: 0;
     width: 100%;
 }
+
 
