@@ -583,15 +583,15 @@ exit
 
                 0: `####################### CHAMADO GSOP #######################
 
-Contrato: 33438951
+Contrato: 
 
-Chat: 305629859 
+Chat:  
 
-Nome Assinante: RITA MARIA GONCALVES
+Nome Assinante: 
 
-Cidade: MOGI MIRIM/SP
+Cidade: 
 
-Serial equipamento: ALCLB3EA3E76
+Serial equipamento:
 
 Caminho de rede:
 
@@ -623,6 +623,7 @@ Sem evento massivo
 
     return textos[opcao] || "Clique em um botão para ver as informações.\nAs velocidades estão setadas por padrão em 1000Mbps (1Gb), caso seja necessário ajustar, realizar a alteração manualmente no corpo do script. \n\n\n\nCaso identifique algum problema informar para correção";
 }
+
 
 
 
