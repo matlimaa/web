@@ -144,4 +144,20 @@ input {
     width: 100%;
 }
 
-
+.aviso-link {
+    padding: 12px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    background-color: #222;
+    border: 1px solid #78787c;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+.aviso-link span {
+    text-decoration: underline;
+}
+.aviso-link:hover,
+.aviso-link:focus-visible {
+    background-color: #444;
+}
